@@ -1,0 +1,60 @@
+.vert{
+    color: #D0FFAF;
+}
+
+.orange{
+    color: #FF5841;
+}
+
+.bleu{
+    color: #AFFDFF;
+}
+
+.gris{
+    color: #D6D6D6;
+}
+
+.bleuf{
+    color: #2A3738;
+}
+
+@font-face {
+    font-family: 'kon';
+    src: url('../font/KONKHMERSLEOKCHHER-REGULAR.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+.texte-khmer {
+    font-family: 'kon', sans-serif;
+    text-decoration: none;
+}
+
+#marquage1{
+    font-size: 35px;
+    color: #FF5841;
+}
+
+@font-face {
+    font-family: 'calibri';
+    src: url('../font/CALIBRI.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+.texte-calibri {
+    font-family: 'calibri', sans-serif;
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: 'calibri2';
+    src: url('../font/CALIBRI.TTF') format('truetype');
+    font-style: normal;
+  }
+
+.texte-calibri2 {
+    font-family: 'calibri2', sans-serif;
+    text-decoration: none;
+    font-size: larger;
+}
