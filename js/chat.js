@@ -1,4 +1,4 @@
-    // Base de connaissances en JSON
+
 const chatbotKnowledge = {
 "salutations": {
     "keywords": ["bonjour", "salut", "hello", "hey", "coucou"],
@@ -72,7 +72,6 @@ const notificationBadge = document.getElementById('notificationBadge');
 let isChatOpen = false;
 let hasNewMessage = true;
 
-// Fonction pour ouvrir/fermer le chat
 function toggleChat() {
 isChatOpen = !isChatOpen;
 
@@ -88,7 +87,6 @@ if (isChatOpen) {
 }
 }
 
-// Afficher notification
 function showNotification() {
 if (!isChatOpen && !hasNewMessage) {
     notificationBadge.style.display = 'flex';
@@ -194,7 +192,6 @@ if (e.key === 'Enter') {
 }
 });
 
-// Message de bienvenue avec suggestions
 setTimeout(() => {
 addMessage("Voici quelques choses que vous pouvez me demander :", true, [
     "Qui es-tu ?",
