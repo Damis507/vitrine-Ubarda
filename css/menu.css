@@ -4,7 +4,7 @@ body{
     
 }
 
-nav{
+header{
     display: flex;
     justify-content: space-between;
     margin-left: 50px;
@@ -112,7 +112,7 @@ nav{
 
 @keyframes rebond {
     0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-3px); }
+    50% { transform: translateY(-1px); }
 }
 /*----------------------------------------------------------------*/
 

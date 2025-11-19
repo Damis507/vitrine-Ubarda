@@ -31,8 +31,8 @@
 }
 
 #marquage1{
-    font-size: 35px;
-    color: #FF5841;
+    font-size: 50px;
+    color: #AFFDFF;
 }
 
 @font-face {
@@ -47,14 +47,8 @@
     text-decoration: none;
 }
 
-@font-face {
-    font-family: 'calibri2';
-    src: url('../font/CALIBRI.TTF') format('truetype');
-    font-style: normal;
-  }
-
 .texte-calibri2 {
-    font-family: 'calibri2', sans-serif;
+    font-family: 'calibri', sans-serif;
     text-decoration: none;
     font-size: larger;
 }
